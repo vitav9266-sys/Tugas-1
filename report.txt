@@ -1,0 +1,21 @@
+=== Laporan file sistem ===
+Jumlah file per folder: 
+37
+
+Total baris ukuran setiap folder: 
+24K	archives
+4.0K	cari.sh
+24K	documents
+24K	images
+24K	logs
+4.0K	organisir.sh
+4.0K	report.sh
+4.0K	report.txt
+
+Total baris dalam semua file teks: 
+ 1 documents/file3.txt
+ 1 documents/file4.txt
+ 1 documents/file1.txt
+ 1 documents/file2.txt
+ 1 documents/file5.txt
+ 5 total
